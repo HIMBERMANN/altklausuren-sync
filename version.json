@@ -1,10 +1,10 @@
 {
  "format": 1,
- "version": "2026-12-07.2147",
- "hinweis": "Erster Stand",
- "sha256_gz": "87b794dec5e6f46b1b4758c4f5429f2b52a55f2355b81999dfc305de0013a25a",
- "sha256_roh": "bbf46e5818dd2a6daaf715b68a554c9d0909be6f1b9445d1a891f2cc828e458a",
- "ankizin_notizen": 35136,
- "eigene_karten": 2805,
- "bytes_gz": 1163024
+ "version": "2026-12-09.1026",
+ "hinweis": "Stand 09.12.2026: Palliativmedizin, Unfallchirurgie und Orthopädie (Semester 9) ergänzt",
+ "sha256_gz": "cb755a011040327bb6b39096adbc08a983b44af90cfce4691c92c8bacd391a46",
+ "sha256_roh": "6282d9e42ccd4787713f89236b2a6b6a21c7c432f04c34a6cf5d9d7e67aed1ed",
+ "ankizin_notizen": 37423,
+ "eigene_karten": 2905,
+ "bytes_gz": 1230213
 }
